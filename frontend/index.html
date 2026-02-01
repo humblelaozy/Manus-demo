@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manus 风格聊天页</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1>Manus</h1>
+        <span>聊天演示</span>
+      </header>
+
+      <main class="chat-area" id="chatArea">
+        <div class="message assistant">
+          <div class="bubble">你好！输入一条消息试试。</div>
+        </div>
+      </main>
+
+      <footer class="composer">
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="输入消息..."
+          maxlength="500"
+          autocomplete="off"
+        />
+        <button id="sendButton" type="button">发送</button>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
